@@ -199,9 +199,9 @@ info的app版，封装了许多info的实用功能
 
 网址：<https://github.com/fatalerror-i/ThuWordThesis>
 
-### [计算机系课程攻略](https://github.com/Salensoft/thu-cst-cracker )
+### [计算机系课程攻略](https://github.com/PKUanonym/REKCARC-TSC-UHT)
 
-网址：<https://github.com/Salensoft/thu-cst-cracker>
+网址：<[https://github.com/PKUanonym/REKCARC-TSC-UHT](https://github.com/PKUanonym/REKCARC-TSC-UHT)>
 
 ### [网络学堂下载器](https://github.com/liblaf/thu-learn-downloader)
 
@@ -218,6 +218,7 @@ info的app版，封装了许多info的实用功能
 出国留学指南
 
 网址：<https://feiyue.online/>
+
 # 科研相关网址
 
 清华大学数据库导航系统 <http://nav.lib.tsinghua.edu.cn/xport/dbdh.html>
@@ -245,7 +246,6 @@ info的app版，封装了许多info的实用功能
 开放存取资源图书馆（Open Access Library）<http://www.oalib.com>
 
 谷歌学术 <https://scholar.google.com/> 
-
 
 _上次修改时间：2026-9-1_
 _贡献者：计76林慎吾，无名氏_
