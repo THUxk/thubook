@@ -201,7 +201,7 @@ info的app版，封装了许多info的实用功能
 
 ### [计算机系课程攻略](https://github.com/PKUanonym/REKCARC-TSC-UHT)
 
-网址：<[https://github.com/PKUanonym/REKCARC-TSC-UHT](https://github.com/PKUanonym/REKCARC-TSC-UHT)>
+网址：\<https://github.com/PKUanonym/REKCARC-TSC-UHT>
 
 ### [网络学堂下载器](https://github.com/liblaf/thu-learn-downloader)
 
