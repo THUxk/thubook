@@ -215,7 +215,7 @@ info的app版，封装了许多info的实用功能
 
 ### [THU-math-source](https://github.com/mathsdream/THU-math-source)
 
-收录微积分、线代、概统等基础数学课的资料，基本是当前最全的
+收录微积分、线代、概统等基础数学课的往年题等资料，基本是当前最全的
 
 网址：<https://github.com/mathsdream/THU-math-source>
 
