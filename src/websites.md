@@ -201,7 +201,7 @@ info的app版，封装了许多info的实用功能
 
 ### [计算机系课程攻略](https://github.com/PKUanonym/REKCARC-TSC-UHT)
 
-网址：\<https://github.com/PKUanonym/REKCARC-TSC-UHT>
+网址：<https://github.com/PKUanonym/REKCARC-TSC-UHT>
 
 ### [网络学堂下载器](https://github.com/liblaf/thu-learn-downloader)
 
@@ -212,6 +212,12 @@ info的app版，封装了许多info的实用功能
 收录部分往年试题和练习题
 
 网址：<https://in.closed.social:9443/pastExam>
+
+### [THU-math-source](https://github.com/mathsdream/THU-math-source)
+
+收录微积分、线代、概统等基础数学课的资料，基本是当前最全的
+
+网址：<https://github.com/mathsdream/THU-math-source>
 
 ### [清华飞跃手册](https://feiyue.online/)
 
